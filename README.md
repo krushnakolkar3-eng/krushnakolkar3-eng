@@ -27,7 +27,7 @@ I enjoy building practical web applications and continuously improving my skills
 
 * **iNotebook** — Full-stack notes management application
 * **Swaraja MH** — Web application focused on useful digital tools for farmers
-* **inotebook **— notes app database, backend and frontend used
+* inotebook — notes app database, backend and frontend used
 
 ### 🎯 Goal
 
